@@ -1,0 +1,28 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 60px;
+
+  background: white;
+
+  box-shadow: 0 3px 10px rgba(0,0,0,.1);
+}
+
+.navbar ul {
+  display: flex;
+  gap: 30px;
+
+  list-style: none;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}

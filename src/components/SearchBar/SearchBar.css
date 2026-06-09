@@ -1,0 +1,12 @@
+.search-container {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.search-container input {
+  width: 400px;
+  max-width: 90%;
+  padding: 15px;
+  border-radius: 30px;
+  border: 1px solid #ddd;
+}

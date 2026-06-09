@@ -1,0 +1,16 @@
+.categories {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+}
+
+.categories button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px;
+  background: #ff6b00;
+  color: white;
+  font-weight: bold;
+}
